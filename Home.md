@@ -1,2 +1,3 @@
 Welcome to the ezsh wiki!
-![kekw](images/d.svg)
+![kekw](https://raw.githubusercontent.com/torkleyy/ezsh/main/images/d.svg)
+
