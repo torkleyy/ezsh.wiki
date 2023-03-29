@@ -1,3 +1,3 @@
 Welcome to the ezsh wiki!
-![kekw](images/d.svg)
+![kekw](/images/d.svg)
 
